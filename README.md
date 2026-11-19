@@ -32,7 +32,7 @@ cmd/          small demo programs
 
 | # | Phase | What it contains | Done when | Status |
 |---|---|---|---|---|
-| 1 | Attestation with the SP | Keypair, report bound to the key hash, attested certificate, verifier, key wrapping and reboot continuity | Verifier accepts valid evidence and rejects tampered evidence, in fake mode and on a real VM | Not started |
+| 1 | Attestation with the SP | Keypair, report bound to the key hash, attested certificate, verifier, key wrapping and reboot continuity | Verifier accepts valid evidence and rejects tampered evidence, in fake mode and on a real VM | In Progress |
 | 2 | Peer verification | Nonce challenge, peer checks evidence, short-lived provisional credential, time-capped extension | A peer issues or extends a credential only after fresh evidence | Not started |
 | 3 | Testing and proof-checking | Attack tests (replay, unregistered TEE, wrong measurement, expired or over-cap identity), real-hardware runs, latency and size | Each attack fails for the right reason, and results are labelled simulated or real | Not started |
 | 4 | SPIRE/SPIFFE plugin | Node attestor plugin that accepts TEE-attested reports | A node attests to a SPIRE server through the plugin | Not started |
