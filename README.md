@@ -1,7 +1,8 @@
 # Dissertation - Nucleo 
-Attested node identity for SPIRE when the server isn't reachable at boot, using AMD SEV-SNP.
 
-> **Status:** early design stage. Nothing is implemented yet unless a phase below says so.
+Provisional TEE-Based Node Attestation for Disconnected Edge Nodes in SPIFFE/SPIRE
+
+> **Status:** early implementation stage.
 
 ## Overview
 
